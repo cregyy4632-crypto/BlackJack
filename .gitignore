@@ -1,0 +1,25 @@
+# Java
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# IDEs/Editors
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+
